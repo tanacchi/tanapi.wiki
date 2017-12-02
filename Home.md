@@ -3,4 +3,4 @@
 wiki 使ってみたかっただけなんだけどね
 
 ## Diary
-* [17'11'28](https://github.com/tanacchi/tanaPi3/wiki/17-'11-'28)
+* [17'11'28](https://github.com/tanacchi/tanaPi3/wiki/17'11'28)
